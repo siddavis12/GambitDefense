@@ -1,0 +1,7 @@
+wave,enemy_type,count,spawn_row,spawn_delay_turns
+1,pawn,3,0,0
+2,pawn,4,0,0
+2,knight,1,1,0
+3,pawn,3,0,0
+3,bishop,2,0,0
+3,rook,1,1,0

@@ -1,0 +1,9 @@
+hand_id,hand_name,multiplier,special
+high_card,High Card,1.0,none
+one_pair,One Pair,1.2,none
+two_pair,Two Pair,1.5,none
+three_of_a_kind,Three of a Kind,2.0,none
+straight,Straight,1.8,queen_movement
+flush,Flush,2.0,class_skill
+full_house,Full House,2.5,none
+four_of_a_kind,Four of a Kind,3.5,none

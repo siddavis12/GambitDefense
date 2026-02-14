@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Claude Code 로컬 설정
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Playwright MCP 캐시 (스크린샷, 로그)
+.playwright-mcp/
+
+# MCP 로컬 설정
+.mcp.json
+
+# Playwright 테스트 결과
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

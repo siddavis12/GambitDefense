@@ -1,0 +1,5 @@
+piece_type,base_hp,base_attack,move_pattern
+pawn,5,2,forward_1
+knight,10,4,forward_1
+bishop,8,3,diagonal_1
+rook,15,5,forward_1

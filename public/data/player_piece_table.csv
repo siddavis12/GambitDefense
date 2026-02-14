@@ -1,0 +1,6 @@
+piece_type,base_hp,base_attack,max_cards
+pawn,10,3,5
+knight,15,5,5
+bishop,12,4,5
+rook,20,6,5
+queen,18,7,5

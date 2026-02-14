@@ -1,0 +1,7 @@
+piece_type,pos_x,pos_y
+rook,0,7
+knight,1,7
+bishop,2,7
+king,3,7
+bishop,4,7
+knight,5,7

@@ -1,0 +1,5 @@
+class_id,skill_type,range,max_targets,damage_ratio,duration_turns,damage_reduction,heal_ratio,target
+melee,aoe_attack,2,0,0.8,0,0,0,nearby_enemies
+ranged,pierce,0,99,1.0,0,0,0,line_enemies
+tank,shield,0,0,0,3,0.5,0,self
+healer,team_heal,0,0,0,0,0,1.0,all_allies

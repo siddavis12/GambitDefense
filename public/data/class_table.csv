@@ -1,0 +1,5 @@
+class_id,suit,attack_multiplier,hp_multiplier,attack_range_min,attack_range_max,block_enabled,heal_range,heal_amount_base,description
+melee,spades,1.5,1.0,1,1,false,0,0,인접 1칸 적 타격
+ranged,diamonds,1.0,0.8,3,5,false,0,0,이동 경로상 적 저격
+tank,clubs,0.7,2.0,1,1,true,0,0,적 전진 저지
+healer,hearts,0.5,1.0,1,1,false,1,5,턴 종료 시 주변 아군 회복
